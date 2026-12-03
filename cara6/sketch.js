@@ -11,12 +11,12 @@ function setup() {
   mic.start();}
 function draw() {// Draw significa dibuixar
    //mouseX=300; mouseY=300;
-   let canvigran=random(0,255)
+   let canvigran=random(0,150)
   let canvisuau=noise(0.001*frameCount)*25;
   let canvisuau2=noise(0.001*frameCount+10000)*127;
   let tremolor=random(0,20);
   let tremolorsuau=noise(0,001*frameCount)*10
-  background(30, 25, 25, 45);//Fons de color gris, és de color gris perqué hi ha un numoro entre 0 i 255 i el 0 es negra i el 255 es blanc.
+  background(48,79, 25, 45);//Fons de color gris, és de color gris perqué hi ha un numoro entre 0 i 255 i el 0 es negra i el 255 es blanc.
    let canvimitja = sin(frameCount*0.06)*15;//Genera numeros del 15 al -15
   let Canvigran = cos(frameCount*0.06)*200;//Genera numeros del 200 al -200
   let canvipetit= cos(frameCount*0.06)*7;
@@ -25,33 +25,33 @@ function draw() {// Draw significa dibuixar
   print("mouseX"+mouseX)
    print("mouseY"+mouseY)
    let vol = mic.getLevel();
-  let h = map(vol, 0, 1, 0, 200);
+  let h = map(vol, 0, 1, 0, 220);
   print(vol);
   print(h)
   strokeWeight(3)
-  fill(255+h+tremolor,221+h+Canvigran,3+h+Canvigran);//fill significa omplir de color el que hi ha a continuació en aquest cas el·lipses. El primer numero és el nivell de vermellos(R:red), el segon numero es el nivell de verdos(G:green) i el tercer numero és el nivell de blavos(B:blue). Podem fer 255 X 255 X 255= 16.700.000 de colors diferents. He de posar el color que  vulguis als ull hi ha la cara canviant els 3 numeros, buscant a google colors RGB
-  ellipse(mouseX,mouseY,200+tremolor);//És la cara secera. El primer número significa la posició X (horitzontal) del centre de la el·lipse. El segon numero significa la posicio Y(vertical) del centre de la el·lipse. El tercer numero significa l'amplada de la el·lipse en pixels i el quart l'alçada de la el·lipse. Sempre els numeros son pixels contants des de la cantonada superir esquerra, és a dir el punt 0,0 es troba diferent que a matemàtiques(cantonada inferior esquerra)
-   fill(255-canvigran);//És el color del ulls
+  fill(149+h+tremolor,160+h+Canvigran,300+h+Canvigran);//fill significa omplir de color el que hi ha a continuació en aquest cas el·lipses. El primer numero és el nivell de vermellos(R:red), el segon numero es el nivell de verdos(G:green) i el tercer numero és el nivell de blavos(B:blue). Podem fer 255 X 255 X 255= 16.700.000 de colors diferents. He de posar el color que  vulguis als ull hi ha la cara canviant els 3 numeros, buscant a google colors RGB
+  ellipse(mouseX,mouseY,160+tremolor);//És la cara secera. El primer número significa la posició X (horitzontal) del centre de la el·lipse. El segon numero significa la posicio Y(vertical) del centre de la el·lipse. El tercer numero significa l'amplada de la el·lipse en pixels i el quart l'alçada de la el·lipse. Sempre els numeros son pixels contants des de la cantonada superir esquerra, és a dir el punt 0,0 es troba diferent que a matemàtiques(cantonada inferior esquerra)
+   fill(255-canvipetit);//És el color del ulls
   ellipse(mouseX-48,mouseY-28,50,40+canvimitja);//És l'ull dret perquè és 350 de X al centre
   ellipse(mouseX+52,mouseY-28,50,40+canvimitja);//És l'ull esquerra perquè és 250 pixels de la X del centre
   fill(0)
   ellipse(mouseX-48,mouseY-28,20,20+canvimitja)
   fill(0)
   ellipse(mouseX+52,mouseY-28,20,20+canvimitja)
-  fill(255+h+Canvigran,0+vol+Canvigran,0+vol+Canvigran);// El color de la cara
+  fill(255+h+Canvigran,8+vol+Canvigran,0+vol+Canvigran);// El color de la cara
   arc(mouseX+1,mouseY+50,115,50+h,0,PI)
   fill(255)
    ellipse(mouseX-48,mouseY-33,10,10)
-  ellipse(mouseX+52,mouseY-33,10,10)
+  ellipse(mouseX+52,mouseY-20,10,10)
    noFill();// no omplis de color la cella
-  arc(mouseX-50,mouseY-40,60,35+h+Canvigran,PI,0);//cella esquerra
+  arc(mouseX-30,mouseY-40,60,35+h+Canvigran,PI,0);//cella esquerra
    arc(mouseX+50,mouseY-40,60,35+h+Canvigran,PI,0);//cella dreta:els dos primers números són la X
   // Nariz
   noFill();
-line(mouseX,mouseY-25,mouseX-10,mouseY+25);
+line(mouseX,mouseY-80,mouseX-10,mouseY+25);
   line(mouseX,mouseY-25,mouseX+10,mouseY+25);
   arc(mouseX,mouseY+25,30,20,0,PI);
-  strokeWeight(6)
+  strokeWeight(49)
 
 
 
