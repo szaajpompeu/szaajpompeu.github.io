@@ -18,7 +18,7 @@ function draw() {// Draw significa dibuixar
   let tremolorsuau=noise(0,001*frameCount)*10
   background(30,40, 35, 45);//Fons de color gris, és de color gris perqué hi ha un numoro entre 0 i 255 i el 0 es negra i el 255 es blanc.
    let canvimitja = sin(frameCount*0.06)*15;//Genera numeros del 15 al -15
-  let Canvigran = cos(frameCount*0.06)*200;//Genera numeros del 200 al -200
+  let Canvigran = cos(frameCount*0.06)*200;//Genera numeros del 100 al -200
   let canvipetit= cos(frameCount*0.06)*7;
    let canvimoltgran= cos(frameCount*0.06)*250;
     print(mouseX);
@@ -46,7 +46,7 @@ function draw() {// Draw significa dibuixar
    noFill();// no omplis de color la cella
   arc(mouseX-30,mouseY-40,60,35+h+Canvigran,PI,0);//cella esquerra
    arc(mouseX+50,mouseY-40,60,35+h+Canvigran,PI,0);//cella dreta:els dos primers números són la X
-  // Nariz
+  
   noFill();
 line(mouseX,mouseY-80,mouseX-10,mouseY+25);
   line(mouseX,mouseY-25,mouseX+10,mouseY+25);
