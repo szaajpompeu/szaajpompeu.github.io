@@ -29,7 +29,7 @@ function draw() {// Draw significa dibuixar
   print(vol);
   print(h)
   strokeWeight(3)
-  fill(149+h+tremolor,160+h+Canvigran,300+h+Canvigran);//fill significa omplir de color el que hi ha a continuació en aquest cas el·lipses. El primer numero és el nivell de vermellos(R:red), el segon numero es el nivell de verdos(G:green) i el tercer numero és el nivell de blavos(B:blue). Podem fer 255 X 255 X 255= 16.700.000 de colors diferents. He de posar el color que  vulguis als ull hi ha la cara canviant els 3 numeros, buscant a google colors RGB
+  fill(149+h+canvimitja,160+h+Canvigran,300+h+Canvigran);//fill significa omplir de color el que hi ha a continuació en aquest cas el·lipses. El primer numero és el nivell de vermellos(R:red), el segon numero es el nivell de verdos(G:green) i el tercer numero és el nivell de blavos(B:blue). Podem fer 255 X 255 X 255= 16.700.000 de colors diferents. He de posar el color que  vulguis als ull hi ha la cara canviant els 3 numeros, buscant a google colors RGB
   ellipse(mouseX,mouseY,160+tremolor);//És la cara secera. El primer número significa la posició X (horitzontal) del centre de la el·lipse. El segon numero significa la posicio Y(vertical) del centre de la el·lipse. El tercer numero significa l'amplada de la el·lipse en pixels i el quart l'alçada de la el·lipse. Sempre els numeros son pixels contants des de la cantonada superir esquerra, és a dir el punt 0,0 es troba diferent que a matemàtiques(cantonada inferior esquerra)
    fill(255-canvipetit);//És el color del ulls
   ellipse(mouseX-48,mouseY-28,50,40+canvimitja);//És l'ull dret perquè és 350 de X al centre
