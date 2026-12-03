@@ -35,7 +35,7 @@ function draw() {// Draw significa dibuixar
   ellipse(mouseX-48,mouseY-28,50,40+canvimitja);//És l'ull dret perquè és 350 de X al centre
   ellipse(mouseX+52,mouseY-28,50,40+canvimitja);//És l'ull esquerra perquè és 250 pixels de la X del centre
   fill(0)
-  ellipse(mouseX-48,mouseY-28,20,20+canvimitja)
+  ellipse(mouseX-48,mouseY-28,20,20+canvgran)
   fill(0)
   ellipse(mouseX+52,mouseY-28,20,20+canvimitja)
   fill(255+h+Canvigran,8+vol+Canvigran,0+vol+Canvigran);// El color de la cara
