@@ -15,7 +15,7 @@ function draw() {// Draw significa dibuixar
   let canvisuau=noise(0.001*frameCount)*25;
   let canvisuau2=noise(0.001*frameCount+10000)*127;
   let tremolor=random(0,20);
-  let tremolorsuau=noise(0,001*frameCount)*10
+  let tremolorsuau=noise(0.001*frameCount)*10
   background(30,40, 35, 45);//Fons de color gris, és de color gris perqué hi ha un numoro entre 0 i 255 i el 0 es negra i el 255 es blanc.
    let canvimitja = sin(frameCount*0.06)*15;//Genera numeros del 15 al -15
   let Canvigran = cos(frameCount*0.06)*200;//Genera numeros del 100 al -200
